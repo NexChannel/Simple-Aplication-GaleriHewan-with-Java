@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">GaleriHewan</string>
+
+    <string name="animal_name">Galeri Hewan</string>
+    <string name="synopsis">Sinopsis</string>
+    <string name="title">Title</string>
+
+    <string-array name="data_title">
+        <item>Gajah</item>
+        <item>Kucing</item>
+        <item>Panda</item>
+        <item>Singa</item>
+        <item>Kelinci</item>
+        <item>Zebra</item>
+        <item>Kanguru</item>
+        <item>Anjing</item>
+        <item>Sapi</item>
+        <item>Kupu kupu</item>
+    </string-array>
+
+    <string-array name="data_synopsis">
+        <item>Gajah adalah mamalia darat terbesar di dunia yang dikenal karena tubuhnya yang besar, belalai panjang, dan gading yang khas. Hewan ini tergolong dalam keluarga Elephantidae dan terbagi menjadi tiga spesies utama: gajah Afrika savana, gajah Afrika hutan, dan gajah Asia. Gajah dikenal memiliki kecerdasan tinggi, ingatan kuat, dan ikatan sosial yang erat dalam kelompoknya. Mereka hidup berkelompok dan berkomunikasi melalui suara, getaran, dan gerakan tubuh.
+
+Gajah memainkan peran penting dalam ekosistem sebagai "penggarap alam", membantu menyebarkan biji tumbuhan dan menciptakan jalur bagi hewan lain di hutan. Sayangnya, populasi gajah terus menurun akibat perburuan ilegal untuk diambil gadingnya dan hilangnya habitat alami. Upaya konservasi terus dilakukan di berbagai belahan dunia untuk melindungi keberlangsungan hidup spesies megah ini.</item>
+        <item>Kucing adalah hewan mamalia karnivora kecil yang telah lama menjadi salah satu hewan peliharaan paling populer di dunia. Dikenal dengan tubuhnya yang lincah, bulu yang lembut, serta perilakunya yang manja dan mandiri, kucing telah hidup berdampingan dengan manusia selama ribuan tahun. Kucing memiliki insting berburu yang tajam, penglihatan malam yang luar biasa, dan kemampuan bergerak secara senyap, menjadikannya predator alami bagi hewan-hewan kecil seperti tikus.
+
+Selain sebagai hewan peliharaan, kucing juga memiliki tempat khusus dalam berbagai budaya dan kepercayaan. Mereka sering dianggap sebagai simbol keberuntungan, penjaga rumah, atau bahkan makhluk misterius. Di balik sifatnya yang tenang dan santai, kucing bisa menunjukkan kasih sayang yang tulus kepada pemiliknya. Namun, mereka juga terkenal akan sikapnya yang suka memilih kapan ingin disentuh atau didekati.
+
+</item>
+        <item>Panda, atau lebih lengkapnya panda raksasa (Ailuropoda melanoleuca), adalah mamalia unik yang berasal dari pegunungan di Tiongkok tengah. Dikenal dengan bulu hitam-putihnya yang khas dan wajahnya yang menggemaskan, panda menjadi salah satu simbol konservasi satwa liar di dunia. Meskipun termasuk dalam kelompok karnivora, makanan utama panda adalah bambu, yang membentuk hampir seluruh pola makannya.
+
+Panda hidup menyendiri di habitat alaminya dan dikenal sebagai hewan yang pendiam dan tenang. Populasi panda sempat mengalami penurunan drastis karena hilangnya habitat dan rendahnya angka kelahiran di alam liar. Namun, berkat berbagai upaya konservasi nasional dan internasional, status panda kini telah meningkat dari “terancam punah” menjadi “rentan”.
+
+Selain perannya dalam ekosistem, panda juga menjadi ikon diplomasi Tiongkok dan simbol persahabatan antarbangsa. Pesonanya yang lucu dan damai menjadikan panda sebagai hewan yang sangat dicintai di seluruh dunia.</item>
+        <item>Singa (Panthera leo) adalah salah satu kucing besar paling ikonik di dunia, dikenal dengan julukan "raja hutan". Hewan ini berasal dari wilayah savana dan padang rumput di Afrika, serta sebagian kecil di India. Singa jantan mudah dikenali karena surainya yang lebat dan gagah, sementara singa betina lebih ramping dan merupakan pemburu utama dalam kelompok.
+
+Singa hidup dalam kelompok sosial yang disebut pride, yang terdiri dari beberapa betina, anak-anak, dan satu atau dua jantan dominan. Mereka dikenal karena kekuatan, keberanian, dan kerja sama dalam berburu, menjadikan mereka predator puncak di habitatnya. Meskipun tampak kuat dan berkuasa, populasi singa terus menurun akibat perburuan, konflik dengan manusia, dan kehilangan habitat.
+
+Sebagai simbol kekuatan dan keberanian dalam banyak budaya, singa sering muncul dalam cerita rakyat, lambang kerajaan, dan film-film populer. Namun di alam liar, mereka adalah hewan yang membutuhkan perlindungan untuk memastikan kelangsungan hidupnya di masa depan.</item>
+        <item>Kelinci adalah hewan mamalia kecil yang dikenal dengan telinganya yang panjang, bulu lembut, dan gerakannya yang lincah. Mereka termasuk dalam keluarga Leporidae dan hidup di berbagai habitat, mulai dari padang rumput, hutan, hingga daerah pegunungan. Kelinci memiliki gigi seri yang terus tumbuh dan biasanya memakan rumput, sayuran, serta tumbuhan lainnya.
+
+Selain sebagai hewan liar, kelinci juga populer sebagai hewan peliharaan karena sifatnya yang jinak dan penampilannya yang menggemaskan. Kelinci memiliki kemampuan berkembang biak yang sangat cepat dan sering dikaitkan dengan simbol kesuburan dan kehidupan baru dalam berbagai budaya.
+
+Meskipun terlihat rapuh, kelinci memiliki insting bertahan hidup yang kuat, seperti kemampuan berlari cepat dan bersembunyi di liang bawah tanah. Di alam liar, mereka juga menjadi bagian penting dari rantai makanan sebagai mangsa bagi berbagai predator.</item>
+        <item>Zebra adalah hewan mamalia yang terkenal dengan pola garis hitam dan putih di tubuhnya. Hewan ini termasuk dalam keluarga kuda (Equidae) dan berasal dari benua Afrika. Garis-garis unik pada setiap zebra berbeda, seperti sidik jari manusia, dan berfungsi untuk kamuflase serta perlindungan dari predator.
+
+Zebra hidup berkelompok di padang rumput, savana, dan hutan terbuka. Mereka adalah hewan herbivora yang mengonsumsi rumput, dedaunan, dan tanaman lainnya. Zebra juga dikenal sebagai hewan yang kuat dan tangguh, mampu berlari cepat untuk menghindari bahaya. Suara zebra disebut "bray" dan mereka memiliki sistem sosial yang erat dalam kawanan.
+
+Meskipun terlihat damai, zebra bisa menjadi agresif bila terancam, dan mereka memiliki tendangan yang kuat. Karena habitatnya yang terus menyusut dan perburuan liar, beberapa spesies zebra terancam punah, meskipun sebagian besar masih berstatus aman.</item>
+        <item>Kanguru adalah hewan berkantung yang berasal dari Australia dan dikenal karena cara bergeraknya yang unik, yaitu dengan melompat menggunakan kaki belakang yang kuat dan besar. Hewan ini termasuk dalam kelompok marsupial, yaitu mamalia yang mengandung anaknya dalam kantung khusus di perut.
+
+Kanguru hidup di padang rumput, semak belukar, dan daerah kering. Mereka adalah herbivora, yang artinya hanya makan tumbuh-tumbuhan seperti rumput dan daun. Salah satu ciri khas kanguru adalah kantung pada perut betina, tempat anak kanguru (disebut joey) tinggal dan tumbuh selama beberapa bulan setelah lahir.
+
+Kanguru memiliki ekor yang besar dan kuat, yang digunakan untuk menjaga keseimbangan saat melompat atau duduk. Mereka bisa melompat sangat jauh, hingga beberapa meter dalam satu lompatan. Selain itu, kanguru juga merupakan simbol nasional Australia dan sering muncul dalam lambang, uang, dan budaya populer negara tersebut.</item>
+        <item>Anjing adalah hewan mamalia yang telah lama menjadi sahabat manusia. Mereka dikenal setia, cerdas, dan mudah dilatih, sehingga sering dijadikan hewan peliharaan, penjaga, pemburu, bahkan penolong dalam berbagai tugas seperti mencari orang hilang atau membantu penyandang disabilitas.
+
+Anjing berasal dari spesies serigala yang dijinakkan ribuan tahun lalu. Saat ini, ada ratusan ras anjing dengan berbagai ukuran, bentuk, dan sifat. Mereka bisa tinggal di rumah, apartemen, atau bahkan di lingkungan kerja seperti pertanian dan kantor polisi.
+
+Anjing memiliki indra penciuman dan pendengaran yang sangat tajam. Mereka adalah hewan sosial yang membutuhkan perhatian dan kasih sayang dari manusia. Dengan perilaku yang ramah dan penuh kasih, anjing telah menjadi bagian penting dari kehidupan banyak orang di seluruh dunia.</item>
+        <item>Sapi adalah hewan ternak yang banyak dipelihara manusia untuk berbagai keperluan, seperti sumber daging, susu, kulit, dan tenaganya. Hewan ini termasuk dalam keluarga bovidae dan merupakan herbivora, yang berarti hanya memakan tumbuhan seperti rumput, jerami, dan dedaunan.
+
+Sapi memiliki tubuh besar, kaki yang kuat, dan sistem pencernaan khusus yang disebut ruminansia, yaitu perut yang terdiri dari empat bagian untuk membantu mencerna makanan berserat. Sapi juga dikenal sebagai hewan yang jinak dan mudah dipelihara, sehingga menjadi bagian penting dalam pertanian dan kehidupan pedesaan.
+
+Selain nilai ekonomisnya, sapi juga memiliki peran budaya dan religius di berbagai negara. Di India, misalnya, sapi dianggap hewan suci. Sementara itu, di negara lain, sapi menjadi simbol kemakmuran dan sumber pangan utama.</item>
+        <item>Kupu-kupu adalah serangga yang indah dan dikenal karena sayapnya yang berwarna-warni. Hewan ini mengalami proses metamorfosis sempurna, dimulai dari telur, kemudian menjadi ulat (larva), lalu kepompong (pupa), dan akhirnya berubah menjadi kupu-kupu dewasa.
+
+Kupu-kupu memiliki dua pasang sayap bersisik yang berfungsi untuk terbang dan sebagai perlindungan dengan warna-warna yang bisa menakuti pemangsa. Mereka hidup di berbagai habitat seperti taman, hutan, dan padang rumput, dan umumnya memakan nektar dari bunga menggunakan belalai panjangnya.
+
+Selain keindahannya, kupu-kupu juga berperan penting dalam penyerbukan tanaman. Kehadirannya di alam menjadi indikator lingkungan yang sehat. Namun, perubahan iklim dan kerusakan habitat membuat beberapa jenis kupu-kupu kini mulai terancam.</item>
+    </string-array>
+
+    <integer-array name="data_cover">
+        <item>@drawable/gajah</item>
+        <item>@drawable/kucing</item>
+        <item>@drawable/panda</item>
+        <item>@drawable/singa</item>
+        <item>@drawable/kelinci</item>
+        <item>@drawable/zebra</item>
+        <item>@drawable/kanguru</item>
+        <item>@drawable/anjing</item>
+        <item>@drawable/sapi</item>
+        <item>@drawable/kupukupu</item>
+    </integer-array>
+</resources>
