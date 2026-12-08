@@ -1,110 +1,97 @@
-# Simple Application – Galeri Hewan
+<h1 align="center"> Galeri Hewan</h1>
 
-\<p align="center">
-&#x20; \<strong>Aplikasi Galeri Hewan Berbasis Android Menggunakan Java\</strong>
-\</p>
+<p align="center">
+  <strong>Aplikasi Galeri Hewan Berbasis Android Menggunakan Java</strong>
+</p>
 
-\<p align="center">
-&#x20; Aplikasi Android sederhana untuk menampilkan koleksi berbagai jenis hewan dengan tampilan daftar interaktif dan halaman detail informasi.
-\</p>
+<p align="center">
+  Aplikasi Android sederhana untuk menampilkan koleksi berbagai jenis hewan<br>
+  dengan daftar interaktif dan halaman detail informasi.
+</p>
 
-\<p align="center">
-&#x20; ![Platform]\([https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android))
-&#x20; ![Language]\([https://img.shields.io/badge/Language-Java-orange?logo=openjdk](https://img.shields.io/badge/Language-Java-orange?logo=openjdk))
-&#x20; ![IDE]\([https://img.shields.io/badge/IDE-Android%20Studio-blue?logo=androidstudio](https://img.shields.io/badge/IDE-Android%20Studio-blue?logo=androidstudio))
-&#x20; ![Build]\([https://img.shields.io/badge/Build-Gradle-02303A?logo=gradle](https://img.shields.io/badge/Build-Gradle-02303A?logo=gradle))
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform Android">
+  <img src="https://img.shields.io/badge/Language-Java-ED8B00?logo=openjdk&logoColor=white" alt="Language Java">
+  <img src="https://img.shields.io/badge/IDE-Android%20Studio-4285F4?logo=androidstudio&logoColor=white" alt="IDE Android Studio">
+  <img src="https://img.shields.io/badge/Build-Gradle-02303A?logo=gradle&logoColor=white" alt="Build Gradle">
+</p>
+
+<p align="center">
+  <a href="#-tentang-proyek">Tentang</a> •
+  <a href="#-fitur-utama">Fitur</a> •
+  <a href="#-teknologi">Teknologi</a> •
+  <a href="#-struktur-proyek">Struktur</a> •
+  <a href="#-cara-menjalankan">Cara Menjalankan</a> •
+  <a href="#-kontributor">Kontributor</a>
+</p>
 
 ---
 
 ## Tentang Proyek
 
-**Simple Application – Galeri Hewan** merupakan aplikasi berbasis Android yang dikembangkan menggunakan bahasa pemrograman Java dan Android Studio.
+**Galeri Hewan** adalah aplikasi Android yang dikembangkan dengan bahasa Java di Android Studio. Aplikasi ini menampilkan koleksi hewan dalam bentuk daftar berisi gambar dan informasi singkat. Pengguna dapat memilih salah satu hewan untuk melihat informasi lengkapnya di halaman detail.
 
-Aplikasi ini dirancang untuk menampilkan berbagai koleksi hewan dalam bentuk daftar yang dilengkapi dengan gambar dan informasi singkat. Pengguna dapat memilih salah satu hewan untuk melihat informasi lebih detail melalui halaman detail.
-
-Proyek ini dibuat sebagai implementasi pembelajaran pengembangan aplikasi Android, khususnya penggunaan RecyclerView, Adapter, Model, Intent, dan Activity.
+Proyek ini dibuat sebagai implementasi pembelajaran pengembangan aplikasi Android, khususnya **RecyclerView**, **Adapter**, **Model**, **Intent**, dan **Activity**.
 
 ## Fitur Utama
 
-- **Daftar Koleksi Hewan** — Menampilkan berbagai jenis hewan dalam bentuk daftar.
-- **Gambar Hewan** — Setiap hewan dilengkapi gambar sebagai identitas visual.
-- **RecyclerView** — Menggunakan RecyclerView untuk menampilkan daftar secara efisien.
-- **Detail Hewan** — Menampilkan informasi lebih lanjut ketika pengguna memilih salah satu hewan.
-- **Navigasi Antarhalaman** — Menggunakan Intent untuk berpindah dari halaman utama ke halaman detail.
-- **Antarmuka Sederhana** — Tampilan dirancang agar mudah digunakan dan dipahami.
+- **Daftar koleksi hewan** dengan RecyclerView yang efisien
+- **Gambar hewan** sebagai identitas visual setiap item
+- **Halaman detail** berisi informasi lebih lanjut
+- **Navigasi antarhalaman** menggunakan Intent
+- **Antarmuka sederhana** yang mudah digunakan
 
 ## Koleksi Hewan
 
-Aplikasi ini menyediakan beberapa koleksi hewan, di antaranya:
+| 🐶 Anjing | 🐘 Gajah | 🦘 Kanguru | 🐰 Kelinci | 🐱 Kucing |
+| :---: | :---: | :---: | :---: | :---: |
+| 🦋 **Kupu-kupu** | 🐼 **Panda** | 🐮 **Sapi** | 🦁 **Singa** | 🦓 **Zebra** |
 
-| No. | Nama Hewan |
-| --- | ---------- |
-| 1   | Anjing     |
-| 2   | Gajah      |
-| 3   | Kanguru    |
-| 4   | Kelinci    |
-| 5   | Kucing     |
-| 6   | Kupu-kupu  |
-| 7   | Panda      |
-| 8   | Sapi       |
-| 9   | Singa      |
-| 10  | Zebra      |
+## Teknologi
 
-## Teknologi yang Digunakan
-
-| Teknologi      | Keterangan                                      |
-| -------------- | ----------------------------------------------- |
-| Java           | Bahasa pemrograman utama                        |
-| Android Studio | IDE pengembangan aplikasi                       |
-| Android SDK    | Platform pengembangan Android                   |
-| RecyclerView   | Komponen untuk menampilkan daftar hewan         |
-| Adapter        | Menghubungkan data dengan tampilan RecyclerView |
-| XML            | Membuat layout antarmuka aplikasi               |
-| Intent         | Navigasi antar Activity                         |
-| Gradle         | Sistem build dan manajemen dependensi           |
+| Teknologi | Keterangan |
+| --- | --- |
+| **Java** | Bahasa pemrograman utama |
+| **Android Studio** | IDE pengembangan aplikasi |
+| **Android SDK** | Platform pengembangan Android |
+| **XML** | Layout antarmuka aplikasi |
+| **RecyclerView** | Menampilkan daftar hewan |
+| **Adapter** | Menghubungkan data dengan RecyclerView |
+| **Intent** | Navigasi antar-Activity |
+| **Gradle** | Sistem build dan manajemen dependensi |
 
 ## Struktur Proyek
 
+<details>
+<summary><strong>Klik untuk melihat struktur folder</strong></summary>
+
 ```text
-GaleriHewan/
-│
+Simple-Aplication-GaleriHewan-with-Java/
 ├── app/
 │   ├── src/
 │   │   ├── androidTest/
-│   │   │
 │   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   └── com/example/galerihewan/
-│   │   │   │       ├── MainActivity.java
-│   │   │   │       │
-│   │   │   │       ├── adapter/
-│   │   │   │       │   └── ListAnimalAdapter.java
-│   │   │   │       │
-│   │   │   │       ├── form/
-│   │   │   │       │   └── DetailAnimalActivity.java
-│   │   │   │       │
-│   │   │   │       └── model/
-│   │   │   │           └── Animal.java
-│   │   │   │
+│   │   │   ├── java/com/example/galerihewan/
+│   │   │   │   ├── MainActivity.java
+│   │   │   │   ├── adapter/
+│   │   │   │   │   └── ListAnimalAdapter.java
+│   │   │   │   ├── form/
+│   │   │   │   │   └── DetailAnimalActivity.java
+│   │   │   │   └── model/
+│   │   │   │       └── Animal.java
 │   │   │   ├── res/
 │   │   │   │   ├── drawable/
 │   │   │   │   ├── layout/
 │   │   │   │   ├── mipmap/
 │   │   │   │   ├── values/
 │   │   │   │   └── xml/
-│   │   │   │
 │   │   │   └── AndroidManifest.xml
-│   │   │
 │   │   └── test/
-│   │
 │   ├── build.gradle.kts
 │   └── proguard-rules.pro
-│
 ├── gradle/
 │   ├── wrapper/
 │   └── libs.versions.toml
-│
 ├── build.gradle.kts
 ├── gradle.properties
 ├── gradlew
@@ -112,97 +99,67 @@ GaleriHewan/
 └── settings.gradle.kts
 ```
 
-## Persyaratan Sistem
+</details>
 
-Sebelum menjalankan proyek, pastikan perangkat pengembangan telah memiliki:
+## Cara Menjalankan
 
-- Android Studio.
-- Java Development Kit (JDK) yang kompatibel dengan Gradle proyek.
-- Android SDK.
-- Gradle Wrapper yang tersedia di dalam repository.
-- Emulator Android atau perangkat Android fisik untuk menjalankan aplikasi.
+### Persyaratan
 
-## Cara Instalasi dan Menjalankan Proyek
+- Android Studio
+- JDK yang kompatibel dengan versi Gradle proyek
+- Android SDK
+- Emulator atau perangkat Android fisik
 
-### 1. Clone Repository
+### Langkah-langkah
 
-Buka terminal atau PowerShell, kemudian jalankan:
+1. **Clone repository**
 
-```bash
-git clone https://github.com/NexChannel/Simple-Aplication-GaleriHewan-with-Java.git
-```
+   ```bash
+   git clone https://github.com/NexChannel/Simple-Aplication-GaleriHewan-with-Java.git
+   cd Simple-Aplication-GaleriHewan-with-Java
+   ```
 
-### 2. Masuk ke Direktori Proyek
+2. **Buka di Android Studio:** pilih **Open**, lalu pilih folder proyek.
 
-```bash
-cd Simple-Aplication-GaleriHewan-with-Java
-```
+3. **Tunggu Gradle Sync** hingga selesai.
 
-### 3. Buka di Android Studio
+4. **Jalankan aplikasi:** pilih emulator atau perangkat (aktifkan USB Debugging untuk perangkat fisik), lalu klik **Run ▶**.
 
-1. Jalankan Android Studio.
-2. Pilih **Open**.
-3. Pilih folder `Simple-Aplication-GaleriHewan-with-Java`.
-4. Tunggu proses Gradle Sync hingga selesai.
+## Konsep yang Diterapkan
 
-### 4. Jalankan Aplikasi
-
-1. Pilih emulator Android atau hubungkan perangkat Android.
-2. Pastikan USB Debugging telah diaktifkan jika menggunakan perangkat fisik.
-3. Klik tombol **Run ▶** di Android Studio.
-4. Tunggu proses build dan instalasi aplikasi selesai.
-
-## Konsep Pengembangan
-
-Beberapa konsep pemrograman Android yang diterapkan dalam proyek ini:
-
-**1. Activity**
-
-Digunakan untuk mengelola halaman utama dan halaman detail hewan.
-
-**2. RecyclerView**
-
-Digunakan untuk menampilkan kumpulan data hewan dalam bentuk daftar yang dapat di-scroll.
-
-**3. Adapter**
-
-Berfungsi menghubungkan data hewan dengan komponen tampilan pada RecyclerView.
-
-**4. Model**
-
-Class `Animal.java` digunakan untuk merepresentasikan struktur data hewan.
-
-**5. Intent**
-
-Digunakan untuk mengirimkan informasi dan melakukan navigasi dari halaman utama menuju halaman detail.
+| Konsep | Penerapan |
+| --- | --- |
+| **Activity** | Mengelola halaman utama dan halaman detail |
+| **RecyclerView** | Menampilkan data hewan dalam daftar yang dapat di-scroll |
+| **Adapter** | Menghubungkan data hewan dengan tampilan RecyclerView |
+| **Model** | `Animal.java` merepresentasikan struktur data hewan |
+| **Intent** | Mengirim data dan berpindah ke halaman detail |
 
 ## Tujuan Pengembangan
 
-Proyek ini dikembangkan dengan beberapa tujuan:
+- Memahami dasar pengembangan aplikasi Android dengan Java
+- Memahami implementasi RecyclerView dan Adapter
+- Mempelajari pengelolaan data menggunakan Model
+- Memahami navigasi antar-Activity menggunakan Intent
+- Meningkatkan kemampuan membangun antarmuka dengan XML
 
-- Memahami dasar pengembangan aplikasi Android menggunakan Java.
-- Memahami implementasi RecyclerView dan Adapter.
-- Mempelajari pengelolaan data menggunakan Model.
-- Memahami navigasi antar Activity menggunakan Intent.
-- Meningkatkan kemampuan dalam membangun antarmuka aplikasi Android menggunakan XML.
+## 🗺 Rencana Pengembangan
 
-## Pengembangan Selanjutnya
+- [ ] Pencarian nama hewan
+- [ ] Kategori hewan berdasarkan jenis
+- [ ] Informasi habitat dan karakteristik
+- [ ] Fitur favorit
+- [ ] Desain antarmuka yang lebih modern dan responsif
 
-Beberapa fitur yang berpotensi ditambahkan pada versi berikutnya:
+## Kontributor
+**Developer:** [@NexChannel](https://github.com/NexChannel)
 
-- Fitur pencarian nama hewan.
-- Kategori hewan berdasarkan jenisnya.
-- Informasi habitat dan karakteristik hewan.
-- Fitur favorit untuk menyimpan hewan pilihan.
-- Desain antarmuka yang lebih modern dan responsif.
+**Co-authored-by:** [@BluehorizonSky](https://github.com/BluehorizonSky)
+---
 
-## Developer
-
-**NexChannel**
-
-GitHub: [@NexChannel](https://github.com/NexChannel)
-
-Repository: [Simple-Aplication-GaleriHewan-with-Java](https://github.com/NexChannel/Simple-Aplication-GaleriHewan-with-Java)
+<p align="center">
+   Beri bintang pada <a href="https://github.com/NexChannel/Simple-Aplication-GaleriHewan-with-Java">repository ini</a> jika bermanfaat!
+</p>
 
 ## Lisensi
 
