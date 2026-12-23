@@ -169,4 +169,8 @@ Hak cipta atas kode program dan materi proyek tetap berada pada pemilik atau kon
 
 ---
 
-\<p align="center">   \<strong>Developed with ❤️ by NexChannel\</strong>   \<br>   \<sub>Learning, Building, and Creating Android Applications.\</sub> \</p>
+<p align="center">
+  <strong>CLIENT-SERVER</strong> <br>
+  <em>Structured Communication. Modular Development. Scalable Architecture.</em> <br><br>
+  Developed by <strong>NexChannel</strong>
+</p>
